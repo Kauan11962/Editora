@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu da Livraria</title>
+</head>
+<body>
+    <h1>Menu da Livraria</h1>
+
+    <ul>
+        <li><a href="index.php?controle=livroController&metodo=catalogo">Buscar catálogo completo</a></li>
+    </ul>
+
+    <h2>Buscar Livros</h2>
+    <form action="index.php" method="get">
+        <input type="hidden" name="controle" value="livroController">
+        
+        <label for="tipo_busca">Tipo de busca:</label>
+        <select name="metodo" id="tipo_busca">
+            <option value="buscar_por_genero">Por Gênero</option>
+            <option value="buscar_por_ano">Por Ano</option>
+        </select>
+
+        <input type="text" name="valor" placeholder="Digite o gênero ou ano" required>
+        <button type="submit">Buscar</button>
+    </form>
+</body>
+</html>
